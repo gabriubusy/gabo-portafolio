@@ -27,5 +27,21 @@ class ExportStaticSiteTest extends TestCase
         $this->assertStringContainsString('src="/build/', $html);
         $this->assertFileExists(base_path($this->output.'/build/manifest.json'));
         $this->assertFileExists(base_path($this->output.'/favicon.ico'));
+        $this->assertFileExists(base_path($this->output.'/apple-touch-icon.png'));
+        $this->assertFileExists(base_path($this->output.'/images/og.jpg'));
+    }
+
+    // Crawlers reject relative social URLs, so they must survive the rewrite that makes asset paths relative
+    public function test_keeps_the_social_metadata_absolute(): void
+    {
+        $sitio = config('portfolio.sitio');
+
+        $this->artisan('portfolio:export', ['--output' => $this->output])->assertSuccessful();
+
+        $html = File::get(base_path($this->output.'/index.html'));
+
+        $this->assertStringContainsString('<link rel="canonical" href="'.$sitio.'/">', $html);
+        $this->assertStringContainsString('<meta property="og:url" content="'.$sitio.'/">', $html);
+        $this->assertStringContainsString('<meta property="og:image" content="'.$sitio.'/images/og.jpg">', $html);
     }
 }

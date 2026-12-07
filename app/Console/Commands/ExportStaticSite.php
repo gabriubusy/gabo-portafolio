@@ -13,7 +13,7 @@ use Illuminate\Support\Facades\File;
 class ExportStaticSite extends Command
 {
     // Archivos de public/ que el sitio estatico necesita
-    private const PUBLIC_FILES = ['build', 'images', 'favicon.ico', 'robots.txt'];
+    private const PUBLIC_FILES = ['build', 'images', 'favicon.ico', 'apple-touch-icon.png', 'robots.txt'];
 
     public function handle(PortfolioController $controller): int
     {
