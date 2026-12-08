@@ -203,9 +203,10 @@ return [
         [
             'nombre' => 'Ahumados El Duende',
             'titulo' => 'Trazabilidad y producción',
-            'url' => 'https://www.ahumadoselduende.com/es/',
-            'dominio' => 'ahumadoselduende.com',
-            'imagen' => 'images/proyectos/duende.jpg',
+            'url' => null,
+            'dominio' => null,
+            'icono' => 'fish',
+            'color' => '#B45309',
             'descripcion' => 'Sistema interno de Ahumados El Duende, empresa artesanal con más de 30 años: lotes, recepción de materia prima, fases de producción, expediciones e inventario.',
             'rol' => 'Di soporte y ayudé a resolver incidencias, como la corrección de trazabilidad.',
             'stack' => [['Laravel', 'laravel'], ['Livewire', null], ['Trazabilidad', null]],
