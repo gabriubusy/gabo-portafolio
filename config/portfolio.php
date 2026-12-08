@@ -229,7 +229,7 @@ return [
             'imagen' => 'images/proyectos/fisicalcoach.jpg',
             'descripcion' => 'Plataforma que reúne la salud y el rendimiento de los deportistas en un solo lugar para clubes y entrenadores.',
             'rol' => 'Corregí errores de estilos en la interfaz y trabajé en la exportación de informes en PDF.',
-            'stack' => [['Angular', 'angular'], ['Laravel', 'laravel'], ['PHP', 'php']],
+            'stack' => [['Angular', 'angular']],
         ],
         [
             'nombre' => 'Truck Driver',
