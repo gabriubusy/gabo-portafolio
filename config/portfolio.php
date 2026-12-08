@@ -4,7 +4,7 @@ return [
 
     // Public site URL. Open Graph tags and the canonical need it absolute, and it cannot come from
     // APP_URL because the static export rewrites APP_URL into root-relative paths.
-    'sitio' => rtrim(env('PORTFOLIO_URL', 'https://gabo-portafolio.vercel.app'), '/'),
+    'sitio' => rtrim(env('PORTFOLIO_URL', 'https://gabriel-parra-portafolio-ten.vercel.app'), '/'),
 
     'perfil' => [
         'nombre' => 'Gabriel Parra',
